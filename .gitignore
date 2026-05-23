@@ -1,0 +1,7 @@
+*.db
+*.csv
+*.json
+*.gz
+*.log
+__pycache__/
+*.pyc
